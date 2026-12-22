@@ -1,0 +1,17 @@
+# Publish only the site and its assets.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/style.css
+!/page.js
+!/assets/
+/assets/*
+!/assets/drawing-lines.webp
+!/assets/station-lines.webp
+!/assets/process-lines.webp
+!/assets/studio-lines.webp
+!/assets/extension-lines.webp
+!/assets/progen-artist.webp
+!/assets/progen-gpt.webp
+!/assets/progen-65.mp4

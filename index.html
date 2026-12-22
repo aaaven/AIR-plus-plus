@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AIR++ for Augmented Creativity — Aven-Le Zhou</title>
+  <meta name="description" content="AIR++ studies how artists develop ideas through drawing with AI and robots. An artistic research project by Aven-Le Zhou.">
+  <link rel="canonical" href="https://www.aven.cc/AIR-plus-plus/">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="page.js?v=3" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a href="#top">AIR++</a>
+    <span>Artistic Research</span>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <h1 id="title">AIR++ <small>for Augmented Creativity</small></h1>
+        <p class="lead">An artist works with AI to describe a line. A robot draws it. How might the mark on paper change what the artist wants to draw next?</p>
+        <p>AIR++ is an artistic research project about human creativity in collaboration with AI and robots. It begins with computational drawing and asks how artists might discover ways of working they hadn’t imagined when they first picked up a pen.</p>
+      </div>
+      <figure>
+        <a class="enlarge" href="assets/drawing-lines.webp">
+          <img src="assets/drawing-lines.webp" width="1536" height="1024" fetchpriority="high" alt="Black ink line drawing of a robotic arm tracing overlapping curves on white paper.">
+        </a>
+        <figcaption>Robotic drawing · AI-generated concept</figcaption>
+      </figure>
+    </section>
+
+    <nav class="index" aria-label="Contents">
+      <a href="#instruction"><b>01</b><span>One instruction</span></a>
+      <a href="#station"><b>02</b><span>Drawing station</span></a>
+      <a href="#decisions"><b>03</b><span>Artistic decisions</span></a>
+      <a href="#learning"><b>04</b><span>Computational thinking</span></a>
+      <a href="#outlook"><b>05</b><span>Beyond drawing</span></a>
+    </nav>
+
+    <section class="story" id="instruction" aria-labelledby="heading-1">
+      <header>
+        <div class="label">01 <span>ProGen #65</span></div>
+        <h2 id="heading-1">How dense is dense enough?</h2>
+      </header>
+      <div class="pair">
+        <figure>
+          <a class="enlarge" href="assets/progen-artist.webp">
+            <img src="assets/progen-artist.webp" width="1320" height="1213" alt="A dense weave of thick and thin curves, shown in black ink.">
+          </a>
+          <figcaption>Code by Aven-Le Zhou</figcaption>
+        </figure>
+        <figure>
+          <a class="enlarge" href="assets/progen-gpt.webp">
+            <img src="assets/progen-gpt.webp" width="1320" height="1320" loading="lazy" alt="Fine black lines intersect across a white square with a pale margin.">
+          </a>
+          <figcaption>Code by ChatGPT</figcaption>
+        </figure>
+      </div>
+      <div class="copy">
+        <p>For an earlier experiment, ProGen #65, Aven-Le Zhou took an instruction from Sol LeWitt’s Wall Drawing #65. Draw long curves in four colours, distributing them as evenly and densely as possible. Zhou wrote a program in p5.js to carry out the instruction, then asked ChatGPT to write another. The drawings and recording appear here in black and white so you can compare the spacing and weight of the lines.</p>
+        <p>ChatGPT gave “dense” a number. Its program called for 2,000 curves. Look at how much ground still shows through the fine lines. In Zhou’s version, broader strokes leave small pockets of bare ground between them. If a change in pen width can change the sense of density this much, who should decide when the drawing is full?</p>
+        <p>AIR++ asks how artists can recognise and revisit those choices while they are still making the work.</p>
+        <a class="play" href="assets/progen-65.mp4" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8z"/></svg><span>Watch the drawing build up · 11 sec</span></a>
+      </div>
+    </section>
+
+    <section class="story reverse" id="station" aria-labelledby="heading-2">
+      <header>
+        <div class="label">02 <span>AIR+ drawing station</span></div>
+        <h2 id="heading-2">A rule the artist can change</h2>
+      </header>
+      <figure>
+        <a class="enlarge" href="assets/station-lines.webp">
+          <img src="assets/station-lines.webp" width="1536" height="1024" loading="lazy" alt="An artist and a robotic arm share a surface. A laptop shows the paths and a camera looks down on the drawing.">
+        </a>
+        <figcaption>Proposed AIR+ station · Path preview, six-axis arm and overhead camera</figcaption>
+      </figure>
+      <div class="copy">
+        <p>Imagine an artist sketching a wave. She wants each new line to draw close to the last one while leaving a sliver of white between them. How could she describe that sliver precisely enough for a robot to draw it?</p>
+        <p>We plan to build AIR+, a drawing system where the artist can bring a sketch or a sentence and work out an editable rule with AI. One version might repeat the curve and narrow the gap only at each bend. The artist can compare several paths on screen and adjust the minimum spacing. She can also ask why the paths converge where they do. If she likes one turn but finds another too abrupt, she can keep the first and change the rule for the second. Once she approves a path, the software translates it into movements for a six-axis robotic arm.</p>
+      </div>
+    </section>
+
+    <section class="story" id="decisions" aria-labelledby="heading-3">
+      <header>
+        <div class="label">03 <span>Artistic decisions</span></div>
+        <h2 id="heading-3">Which mark changed your mind?</h2>
+      </header>
+      <figure>
+        <a class="enlarge" href="assets/process-lines.webp">
+          <img src="assets/process-lines.webp" width="1536" height="1024" loading="lazy" alt="Illustration of seven framed drawings above five scenes from the studio process.">
+        </a>
+        <figcaption>Exhibition concept · Drawings shown alongside their making</figcaption>
+      </figure>
+      <div class="copy">
+        <p>Suppose the artist approves a preview with a narrow white gap. On paper, the ink spreads and two lines meet. She could widen the gap to keep the white intact. Or she might like the shadow that forms where the lines touch, and decide to repeat it at every crest.</p>
+        <p>In the first case, she revises the rule to get the drawing she had in mind. In the second, something she sees in the ink changes her intention. How often do artists find a new direction this way? Which features of the system help them pursue it?</p>
+        <p>We plan to invite artists to develop a body of work in residence. An overhead camera will record each drawing. AIR+ will keep the photograph alongside the rule and the preview the artist approved. In conversation, artists can point to a particular sheet, explain what they noticed and show how it changed the next one.</p>
+      </div>
+      <details class="example" id="ink">
+        <summary>Try the example · Compare a planned line with simulated ink</summary>
+        <p>Move the slider to vary the gap at each bend. Both drawings use the same paths. The second gives each stroke a wider, uneven edge to suggest how ink might spread.</p>
+        <div class="comparison">
+          <figure>
+            <canvas id="paths" width="1440" height="810" role="img" aria-label="Preview of repeated black paths that draw close at the bends"></canvas>
+            <figcaption>01 · Path preview</figcaption>
+          </figure>
+          <figure>
+            <canvas id="marks" width="1440" height="810" role="img" aria-label="Illustration of wider ink lines merging at the bends"></canvas>
+            <figcaption>02 · Simulated ink spread · Illustrative only</figcaption>
+          </figure>
+        </div>
+        <div class="adjustment">
+          <label for="spacing">Minimum spacing</label>
+          <input type="range" min="2" max="16" value="6" step="1" id="spacing">
+          <output for="spacing">6 px</output>
+          <button type="button" id="reset">Reset</button>
+        </div>
+      </details>
+    </section>
+
+    <section class="story reverse" id="learning" aria-labelledby="heading-4">
+      <header>
+        <div class="label">04 <span>Computational thinking</span></div>
+        <h2 id="heading-4">What can artists do on their own?</h2>
+      </header>
+      <figure>
+        <a class="enlarge" href="assets/studio-lines.webp">
+          <img src="assets/studio-lines.webp" width="1536" height="1024" loading="lazy" alt="Students compare sketches with the lines a robotic arm draws in a proposed studio class.">
+        </a>
+        <figcaption>Studio concept · Comparing sketches and robotic drawings</figcaption>
+      </figure>
+      <div class="copy">
+        <p>An artist can make a drawing she loves with AI and still struggle to explain why it worked. For instance, if a new drawing calls for a band of white that steadily widens, can she work out which part of her rule to change? We want to understand what the collaboration opened up for her and what she can do independently when she faces an unfamiliar problem.</p>
+        <p>In a planned study, two groups of art students will use the same drawing system. One group will receive prompts to predict what a rule will do, compare that prediction with the marks, explain differences and revise the rule. Students in both groups will tackle unfamiliar drawing tasks without generative AI before practice, immediately afterwards and again some time later. Can they carry that way of reasoning into a new drawing? This ability to formulate, test and revise a rule is the aspect of computational thinking we want to study.</p>
+      </div>
+    </section>
+
+    <section class="story" id="outlook" aria-labelledby="heading-5">
+      <header>
+        <div class="label">05 <span>Beyond drawing</span></div>
+        <h2 id="heading-5">The second +</h2>
+      </header>
+      <figure>
+        <a class="enlarge" href="assets/extension-lines.webp">
+          <img src="assets/extension-lines.webp" width="1536" height="1024" loading="lazy" alt="In painting, a robot layers two washes. In sculpture, a gripper turns and joins clay forms.">
+        </a>
+        <figcaption>Possible extensions · Painting and sculpture</figcaption>
+      </figure>
+      <div class="copy">
+        <p>In AIR++, AI stands for artificial intelligence and R for robotics. The first plus leaves room for technologies such as extended reality. The second opens the project to other creative practices. Each practice brings a different question about what to put into a rule and what to leave open until the artist sees the result.</p>
+        <p>In painting, a rule might specify which of two washes goes on first. A painter could reverse the order and compare the colours where they overlap. In sculpture, the angle of a clay piece changes how it rests on the one below it. A sculptor might turn the piece to strengthen the joint, then notice a new shape in the space between the two forms.</p>
+        <p>What would this mean for dance? A pause might last a little longer than the score allows. Could the dancer use that pause to rewrite the next phrase while still moving?</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <a href="https://www.aven.cc/" target="_blank" rel="noopener">Aven-Le Zhou <span aria-hidden="true">↗</span></a>
+      <span>United Arab Emirates University</span>
+    </div>
+    <div class="links">
+      <a href="mailto:aven@uaeu.ac.ae"><span>Contact</span> <span aria-hidden="true">↗</span></a>
+      <a href="#top"><span>Back to top</span> ↑</a>
+    </div>
+  </footer>
+
+  <!-- Render the original four-colour drawings in monochrome without redrawing their paths. -->
+  <svg class="filters" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="ink-only" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 1 0" result="red"/>
+        <feColorMatrix in="SourceGraphic" values="0 1 0 0 0  0 1 0 0 0  0 1 0 0 0  0 0 0 1 0" result="green"/>
+        <feColorMatrix in="SourceGraphic" values="0 0 1 0 0  0 0 1 0 0  0 0 1 0 0  0 0 0 1 0" result="blue"/>
+        <feBlend in="red" in2="green" mode="darken" result="rg"/>
+        <feBlend in="rg" in2="blue" mode="darken"/>
+        <feComponentTransfer>
+          <feFuncR type="linear" slope="2.6" intercept="-1.14"/>
+          <feFuncG type="linear" slope="2.6" intercept="-1.14"/>
+          <feFuncB type="linear" slope="2.6" intercept="-1.14"/>
+        </feComponentTransfer>
+      </filter>
+    </defs>
+  </svg>
+  <dialog aria-label="Media viewer">
+    <img alt="" hidden>
+    <video preload="none" playsinline controls hidden aria-label="ProGen #65, silent screen recording of the artist’s program">
+      <source src="assets/progen-65.mp4" type="video/mp4">
+    </video>
+    <button type="button" aria-label="Close" autofocus>
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M4 20 20 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+    </button>
+  </dialog>
+</body>
+</html>
