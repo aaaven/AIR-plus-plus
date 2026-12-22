@@ -95,6 +95,16 @@ figcaption { font-size: 12px; color: var(--muted); margin-top: 10px; line-height
 
 .filters { position: absolute; pointer-events: none; }
 img[src*="progen-"], dialog video { filter: grayscale(1); filter: url("#ink-only") grayscale(1); }
+.touch-hint { display: none; }
+.pair a:focus-visible img, dialog video:focus-visible { filter: none; }
+@media (hover: hover) {
+  img[src*="progen-"]:hover, dialog video:hover { filter: none; }
+}
+@media (hover: none) {
+  .hover-hint { display: none; }
+  .touch-hint { display: inline; }
+  dialog img[src*="progen-"], dialog video { filter: none; }
+}
 .example { grid-column: 1 / -1; margin-top: 34px; border-top: 1px solid var(--rule); }
 summary { color: var(--blue); cursor: pointer; padding-top: 17px; font-size: 15px; }
 summary:hover { text-decoration: underline; text-underline-offset: 4px; }
